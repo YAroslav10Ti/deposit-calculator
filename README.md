@@ -20,8 +20,8 @@ Desktop-приложение на Python для расчета доходнос�
 ## Запуск
 
 ```bash
-pip install -r requirements.txt
-python deposit_calculator.py
+pip3 install -r requirements.txt
+python3 deposit_calculator.py
 ```
 
 Если используется macOS и команда `python` не работает:
