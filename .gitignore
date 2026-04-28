@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build / temp
+*.log
+
+# Matplotlib cache
+.matplotlib/
+
+# Generated files (если будешь сохранять картинки)
+frames/
+.cache_heart/
